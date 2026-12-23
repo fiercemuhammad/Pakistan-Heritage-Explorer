@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Pakistan's rich cultural heritage, historical landmarks, traditions and food.">
+    <title>Pakistan Heritage Explorer</title>
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Pakistan<span>Heritage.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#explore">Explore</a></li>
+                <li><a href="#culture">Culture</a></li>
+                <li><a href="#food">Food</a></li>
+                <li><a href="#history">History</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">�</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero area -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content container">
+                <p class="hero-subtitle">DISCOVER THE LAND OF DIVERSITY</p>
+                <h1>Explore the Beauty<br>of <span>Pakistan</span></h1>
+
+                <p class="hero-description">
+                    From ancient civilizations to breathtaking mountains,
+                    discover the history, culture and traditions of Pakistan.
+                </p>
+
+                <a href="#explore" class="btn btn-primary">Start Exploring →</a>
+            </div>
+
+            <div class="hero-bottom">
+                A JOURNEY THROUGH HISTORY, CULTURE & HERITAGE
+            </div>
+        </section>
+
+        <!-- A little introduction -->
+        <section class="intro section-padding">
+            <div class="container intro-content">
+                <p class="section-label">WELCOME TO PAKISTAN</p>
+                <h2>A Land of History,<br>Culture and Beauty.</h2>
+
+                <p>
+                    Pakistan is home to ancient civilizations, remarkable
+                    architecture, diverse cultures and extraordinary
+                    natural landscapes. Every region has its own stories,
+                    traditions and treasures waiting to be discovered.
+                </p>
+            </div>
+        </section>
+
+        <!-- Explore different places -->
+        <section class="explore section-padding" id="explore">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-label">DISCOVER THE COUNTRY</p>
+                        <h2>Explore Pakistan</h2>
+                    </div>
+                    <p>
+                        Discover remarkable destinations from across
+                        Pakistan's provinces and regions.
+                    </p>
+                </div>
+
+                <!-- Search and region filter -->
+                <div class="filter-container">
+                    <input type="search" id="search-input" placeholder="Search for a destination..." aria-label="Search destinations">
+
+                    <select id="province-filter" aria-label="Filter by region">
+                        <option value="all">All Regions</option>
+                        <option value="punjab">Punjab</option>
+                        <option value="sindh">Sindh</option>
+                        <option value="kpk">Khyber Pakhtunkhwa</option>
+                        <option value="balochistan">Balochistan</option>
+                        <option value="gilgit">Gilgit-Baltistan</option>
+                        <option value="islamabad">Islamabad</option>
+                    </select>
+                </div>
+
+                <div class="destination-grid" id="destination-grid">
+
+                    <article class="destination-card" data-region="punjab">
+                        <div class="card-image">
+                            <img src="images/lahore-fort.jpg" alt="Historic Lahore Fort">
+                            <span class="card-tag">Historical</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="card-location">LAHORE, PUNJAB</p>
+                            <h3>Lahore Fort</h3>
+                            <p>A historic Mughal-era fort known for its impressive architecture and artistic details.</p>
+                            <button class="favorite-btn" aria-label="Add Lahore Fort to favourites" data-id="lahore-fort">♡</button>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-region="punjab">
+                        <div class="card-image">
+                            <img src="images/badshahi-mosque.jpg" alt="Badshahi Mosque in Lahore">
+                            <span class="card-tag">Architecture</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="card-location">LAHORE, PUNJAB</p>
+                            <h3>Badshahi Mosque</h3>
+                            <p>An iconic Mughal mosque celebrated for its grand design and historical significance.</p>
+                            <button class="favorite-btn" aria-label="Add Badshahi Mosque to favourites" data-id="badshahi-mosque">♡</button>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-region="islamabad">
+                        <div class="card-image">
+                            <img src="images/faisal-mosque.jpg" alt="Faisal Mosque in Islamabad">
+                            <span class="card-tag">Architecture</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="card-location">ISLAMABAD</p>
+                            <h3>Faisal Mosque</h3>
+                            <p>A distinctive modern mosque surrounded by the scenic Margalla Hills.</p>
+                            <button class="favorite-btn" aria-label="Add Faisal Mosque to favourites" data-id="faisal-mosque">♡</button>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-region="sindh">
+                        <div class="card-image">
+                            <img src="images/mohenjo-daro.jpg" alt="Ancient archaeological remains at Mohenjo-daro">
+                            <span class="card-tag">Ancient History</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="card-location">LARKANA, SINDH</p>
+                            <h3>Mohenjo-daro</h3>
+                            <p>One of the most significant archaeological sites of the ancient Indus Valley Civilization.</p>
+                            <button class="favorite-btn" aria-label="Add Mohenjo-daro to favourites" data-id="mohenjo-daro">♡</button>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-region="gilgit">
+                        <div class="card-image">
+                            <img src="images/hunza-valley.jpg" alt="Mountain landscape in Hunza Valley">
+                            <span class="card-tag">Nature</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="card-location">GILGIT-BALTISTAN</p>
+                            <h3>Hunza Valley</h3>
+                            <p>A spectacular mountain region famous for its landscapes, villages and cultural heritage.</p>
+                            <button class="favorite-btn" aria-label="Add Hunza Valley to favourites" data-id="hunza-valley">♡</button>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-region="sindh">
+                        <div class="card-image">
+                            <img src="images/makli-necropolis.jpg" alt="Historic tombs at Makli Necropolis">
+                            <span class="card-tag">Heritage</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="card-location">THATTA, SINDH</p>
+                            <h3>Makli Necropolis</h3>
+                            <p>A remarkable historic cemetery containing centuries of funerary architecture.</p>
+                            <button class="favorite-btn" aria-label="Add Makli Necropolis to favourites" data-id="makli-necropolis">♡</button>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-region="balochistan">
+                        <div class="card-image">
+                            <img src="images/balochistan.jpg" alt="Landscape in Balochistan">
+                            <span class="card-tag">Nature</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="card-location">BALOCHISTAN</p>
+                            <h3>Explore Balochistan</h3>
+                            <p>Discover the diverse landscapes, historic sites and cultural traditions of Balochistan.</p>
+                            <button class="favorite-btn" aria-label="Add Balochistan to favourites" data-id="balochistan">♡</button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="empty-message" id="empty-message" hidden>
+                    No destinations found. Try another search.
+                </p>
+            </div>
+        </section>
+
+        <!-- Culture and traditions -->
+        <section class="culture section-padding" id="culture">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-label">OUR IDENTITY</p>
+                        <h2>Culture & Traditions</h2>
+                    </div>
+                    <p>Explore the customs, art and traditions that make Pakistan culturally diverse.</p>
+                </div>
+
+                <div class="culture-grid">
+                    <article class="culture-card">
+                        <img src="images/ajrak.jpg" alt="Traditional Sindhi Ajrak">
+                        <div class="culture-card-content">
+                            <h3>Traditional Clothing</h3>
+                            <p>Discover regional clothing, embroidery, Ajrak and traditional textiles.</p>
+                        </div>
+                    </article>
+
+                    <article class="culture-card">
+                        <img src="images/kalash-festival.jpg" alt="Traditional Kalash cultural festival">
+                        <div class="culture-card-content">
+                            <h3>Festivals</h3>
+                            <p>Experience regional celebrations, cultural gatherings and festivals.</p>
+                        </div>
+                    </article>
+
+                    <article class="culture-card">
+                        <img src="images/traditional-music.jpg" alt="Traditional Pakistani musical instruments">
+                        <div class="culture-card-content">
+                            <h3>Music & Arts</h3>
+                            <p>Explore traditional music, folk performances and regional artistic expressions.</p>
+                        </div>
+                    </article>
+
+                    <article class="culture-card">
+                        <img src="images/truck-art.jpg" alt="Colourful Pakistani truck art">
+                        <div class="culture-card-content">
+                            <h3>Handicrafts</h3>
+                            <p>Discover colourful truck art, pottery, embroidery and craftsmanship.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pakistani food -->
+        <section class="food section-padding" id="food">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-label">A TASTE OF PAKISTAN</p>
+                        <h2>Food & Flavours</h2>
+                    </div>
+                    <p>Discover famous dishes and culinary traditions from different regions of Pakistan.</p>
+                </div>
+
+                <div class="food-grid">
+                    <article class="food-card">
+                        <img src="images/biryani.jpg" alt="Traditional Pakistani biryani">
+                        <div>
+                            <h3>Biryani</h3>
+                            <p>Rice dish with spices and meat, particularly associated with Karachi and Sindh.</p>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <img src="images/nihari.jpg" alt="Traditional nihari">
+                        <div>
+                            <h3>Nihari</h3>
+                            <p>A slow-cooked meat stew widely associated with Lahore and Karachi.</p>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <img src="images/chapli-kebab.jpg" alt="Traditional Peshawari chapli kebab">
+                        <div>
+                            <h3>Chapli Kebab</h3>
+                            <p>A famous spiced minced-meat dish associated with Peshawar.</p>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <img src="images/sajji.jpg" alt="Traditional Balochi sajji">
+                        <div>
+                            <h3>Sajji</h3>
+                            <p>A traditional roasted dish strongly associated with Balochistan.</p>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <img src="images/saag.jpg" alt="Traditional Punjabi saag">
+                        <div>
+                            <h3>Saag</h3>
+                            <p>A traditional leafy-green dish commonly associated with Punjab.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Important events in history -->
+        <section class="history section-padding" id="history">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-label">THROUGH THE CENTURIES</p>
+                        <h2>Historical Timeline</h2>
+                    </div>
+                    <p>Explore selected milestones connected to the history of Pakistan.</p>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <span class="timeline-year">c. 2600 BCE</span>
+                        <div>
+                            <h3>Indus Valley Civilization</h3>
+                            <p>Major urban settlements flourished at sites including Mohenjo-daro and Harappa.</p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-year">712 CE</span>
+                        <div>
+                            <h3>Arab Conquest of Sindh</h3>
+                            <p>Muhammad bin Qasim's campaign brought parts of Sindh under Arab rule.</p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-year">1526</span>
+                        <div>
+                            <h3>Mughal Empire</h3>
+                            <p>The Mughal Empire was established in the Indian subcontinent.</p>
+                        </div>
+                    </article>          
+
+                    <article class="timeline-item">
+                        <span class="timeline-year">1940</span>
+                        <div>
+                            <h3>Lahore Resolution</h3>
+                            <p>The Lahore Resolution was adopted on 23 March 1940.</p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-year">1947</span>
+                        <div>
+                            <h3>Independence of Pakistan</h3>
+                            <p>Pakistan emerged as an independent state on 14 August 1947.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="history-note">
+                    Historical dates and interpretations should be checked against reliable historical sources before publication.
+                </p>
+            </div>
+        </section>
+
+        <!-- About the website -->
+        <section class="about section-padding" id="about">
+            <div class="container about-content">
+                <div>
+                    <p class="section-label">ABOUT THIS PROJECT</p>
+                    <h2>Preserving Our Heritage. Sharing Our Stories.</h2>
+
+                    <p>
+                        Pakistan Heritage Explorer is an educational project
+                        designed to introduce visitors to Pakistan's historical
+                        landmarks, cultural traditions, regional cuisines and
+                        natural beauty.
+                    </p>
+
+                    <p>
+                        Its purpose is to encourage cultural awareness,
+                        historical learning and appreciation of Pakistan's
+                        diverse heritage.
+                    </p>
+                </div>
+
+                <div class="about-highlight">
+                    <span>�🇰</span>
+                    <h3>Discover Pakistan</h3>
+                    <p>
+                        Every place has a story.
+                        Every tradition has a meaning.
+                        Every region has a heritage.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Website footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">Pakistan<span>Heritage.</span></a>
+            <p>Exploring the history, culture and beauty of Pakistan.</p>
+            <p class="copyright">© 2026 Pakistan Heritage Explorer. Educational project.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
